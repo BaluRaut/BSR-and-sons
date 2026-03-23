@@ -2,7 +2,7 @@
 
 **App:** English Mitra
 **Developer:** BSR and Sons
-**Effective Date:** May 21, 2024
+**Effective Date:** March 23, 2026
 **Last Updated:** March 23, 2026
 
 BSR and Sons built the **English Mitra** app as a free app. This SERVICE is provided by BSR and Sons at no cost and is intended for use as is.
